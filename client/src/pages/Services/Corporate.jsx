@@ -28,7 +28,7 @@ import HeroImage from "../../assets/images/servicess/corparate.jpg";
 const services = [
   {
     icon: AlertTriangle,
-    title: "Corporate Fraud Investigation",
+    title: "Corporate Fraud Investigations",
     description:
       "Examine suspected fraudulent activities, irregularities and potential financial misconduct through lawful investigation methods.",
   },
